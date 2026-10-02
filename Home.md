@@ -272,18 +272,18 @@ Agregar en esta sección las capturas del proyecto.
 
 ```markdown
 ### Ladder en CODESYS
-
-<img width="1397" height="737" alt="image" src="https://github.com/user-attachments/assets/8e9013cf-71fa-4929-b2a4-ac194e23b100" />
+<img width="1397" height="737" alt="Screenshot 2026-10-01 212831" src="https://github.com/user-attachments/assets/68f56166-8207-44c0-81ba-aef787e8400c" />
 
 ### HMI
 
-<img width="572" height="822" alt="image" src="https://github.com/user-attachments/assets/8318a0ba-ac0f-484c-9cec-c0e91e522408" />
+<img width="572" height="822" alt="Screenshot 2026-10-01 212911" src="https://github.com/user-attachments/assets/3fab08b1-2d9e-4b29-9ef6-659835074155" />
+ src="https://github.com/user-attachments/assets/8318a0ba-ac0f-484c-9cec-c0e91e522408" />
 
 ### Ladder en OpenPLC
 
-<img width="1466" height="535" alt="image" src="https://github.com/user-attachments/assets/7a7ef39f-59b7-4930-805b-1f58dce3d259" />
-<img width="1562" height="906" alt="image" src="https://github.com/user-attachments/assets/1f5033f4-8dae-4901-8c15-0783d5581145" />
-<img width="1588" height="938" alt="image" src="https://github.com/user-attachments/assets/b7129c4f-c220-4ac6-be9e-47dca09b1a18" />
+<img width="1466" height="535" alt="Screenshot 2026-10-01 212934" src="https://github.com/user-attachments/assets/e1c60066-16f6-43ed-b21e-d93747d3f06c" />
+<img width="1562" height="906" alt="Screenshot 2026-10-01 213001" src="https://github.com/user-attachments/assets/ab025c10-c6d4-40f9-a372-6b47267fe697" />
+<img width="1588" height="938" alt="Screenshot 2026-10-01 213011" src="https://github.com/user-attachments/assets/9554e838-0a20-4563-b264-e5f8e623cb42" />
 
 
 ### Video demonstrativo
