@@ -273,17 +273,21 @@ Agregar en esta sección las capturas del proyecto.
 ```markdown
 ### Ladder en CODESYS
 
-![Ladder CODESYS](images/codesys-ladder.png)
+<img width="1397" height="737" alt="image" src="https://github.com/user-attachments/assets/8e9013cf-71fa-4929-b2a4-ac194e23b100" />
 
 ### HMI
 
-![HMI CODESYS](images/hmi.png)
+<img width="572" height="822" alt="image" src="https://github.com/user-attachments/assets/8318a0ba-ac0f-484c-9cec-c0e91e522408" />
 
 ### Ladder en OpenPLC
 
-![OpenPLC](images/openplc.png)
+<img width="1466" height="535" alt="image" src="https://github.com/user-attachments/assets/7a7ef39f-59b7-4930-805b-1f58dce3d259" />
+<img width="1562" height="906" alt="image" src="https://github.com/user-attachments/assets/1f5033f4-8dae-4901-8c15-0783d5581145" />
+<img width="1588" height="938" alt="image" src="https://github.com/user-attachments/assets/b7129c4f-c220-4ac6-be9e-47dca09b1a18" />
 
-### Hardware
 
-![Hardware](images/hardware.png)
-```
+### Video demonstrativo
+
+https://youtube.com/shorts/LroLp4Uufow
+
+
