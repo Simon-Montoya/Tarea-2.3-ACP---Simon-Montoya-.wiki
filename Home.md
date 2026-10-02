@@ -276,7 +276,7 @@ Agregar en esta sección las capturas del proyecto.
 ### HMI
 
 <img width="572" height="822" alt="Screenshot 2026-10-01 212911" src="https://github.com/user-attachments/assets/3fab08b1-2d9e-4b29-9ef6-659835074155" />
- src="https://github.com/user-attachments/assets/8318a0ba-ac0f-484c-9cec-c0e91e522408" />
+
 
 ### Ladder en OpenPLC
 
