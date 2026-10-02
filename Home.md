@@ -270,7 +270,6 @@ La lógica de detección de errores también permite identificar combinaciones d
 
 Agregar en esta sección las capturas del proyecto.
 
-```markdown
 ### Ladder en CODESYS
 <img width="1397" height="737" alt="Screenshot 2026-10-01 212831" src="https://github.com/user-attachments/assets/68f56166-8207-44c0-81ba-aef787e8400c" />
 
